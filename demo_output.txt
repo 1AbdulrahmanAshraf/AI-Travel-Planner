@@ -1,0 +1,45 @@
+model
+search_attractions
+search_hotels
+retrieve_travel_info
+estimate_transport
+model
+{
+  "ok": true,
+  "result": {
+    "valid": false,
+    "issues": [
+      "Budget exceeded by 770 EGP."
+    ],
+    "warnings": [],
+    "budget": {
+      "accommodation": 2200,
+      "food": 750,
+      "transport": 170,
+      "activities": 200,
+      "reserve": 150,
+      "total": 3470,
+      "remaining": -770
+    }
+  }
+}
+model
+{
+  "ok": true,
+  "result": {
+    "valid": true,
+    "issues": [],
+    "warnings": [],
+    "budget": {
+      "accommodation": 1300,
+      "food": 750,
+      "transport": 170,
+      "activities": 200,
+      "reserve": 150,
+      "total": 2570,
+      "remaining": 130
+    }
+  }
+}
+model
+STATUS: completed

@@ -1,0 +1,14 @@
+langchain>=0.3,<2
+langchain-groq>=0.2,<2
+langgraph>=0.2,<2
+langchain-text-splitters>=0.3,<2
+mcp>=1.9,<2
+chromadb>=0.6,<2
+streamlit>=1.40,<2
+pydantic>=2.10,<3
+python-dotenv>=1,<2
+numpy>=1.26,<3
+scikit-learn>=1.4,<2
+pytest>=8,<10
+
+langchain-google-genai>=4,<5
