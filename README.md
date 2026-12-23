@@ -1,7 +1,5 @@
 # AI Travel Planner Agent
 
-**AIM414 — Autonomous Intelligent Systems (IAS) | 2026/2027**
-
 An autonomous, budget-aware travel planner for Cairo, Alexandria, and Luxor. The system uses an LLM to select tools, retrieve travel knowledge, build a daily itinerary, validate it against constraints, and revise it through conversation. It is a planning prototype, not a booking service.
 
 ## Features
